@@ -1,0 +1,67 @@
+/*
+ * Entrada do Tailwind usada só para COMPILAR o styles.css estático.
+ * Os tokens de cor (oklch) são os mesmos do projeto original (src/styles.css).
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 0.94 0.017 80;
+  --foreground: 0.28 0.04 265;
+  --card: 1 0 0;
+  --card-foreground: 0.28 0.04 265;
+  --popover: 1 0 0;
+  --popover-foreground: 0.28 0.04 265;
+  --primary: 0.5 0.045 225;
+  --primary-foreground: 0.99 0 0;
+  --secondary: 0.5 0.045 225;
+  --secondary-foreground: 0.99 0 0;
+  --muted: 0.89 0.022 80;
+  --muted-foreground: 0.45 0.035 225;
+  --accent: 0.54 0.15 33;
+  --accent-foreground: 0.99 0 0;
+  --success: 0.52 0.1 160;
+  --success-foreground: 0.99 0 0;
+  --success-soft: 0.9 0.045 165;
+  --warning-soft: 0.9 0.04 40;
+  --info-soft: 0.88 0.022 190;
+  --destructive: 0.54 0.15 33;
+  --destructive-foreground: 0.99 0 0;
+  --border: 0.77 0.022 195;
+  --input: 0.77 0.022 195;
+  --ring: 0.5 0.045 225;
+
+  --gradient-sea: linear-gradient(160deg, oklch(0.42 0.045 228), oklch(0.5 0.045 225) 60%, oklch(0.58 0.04 215));
+  --shadow-card: 0 1px 2px oklch(0.5 0.045 225 / 8%), 0 4px 14px -6px oklch(0.5 0.045 225 / 18%);
+  --shadow-cta: 0 10px 24px -8px oklch(0.54 0.15 33 / 50%);
+}
+
+@layer base {
+  * {
+    border-color: oklch(var(--border));
+  }
+  html {
+    font-family: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  }
+  body {
+    background-color: oklch(var(--background));
+    color: oklch(var(--foreground));
+  }
+}
+
+@layer utilities {
+  .bg-sea {
+    background-image: var(--gradient-sea);
+  }
+  .shadow-card {
+    box-shadow: var(--shadow-card);
+  }
+  .shadow-cta {
+    box-shadow: var(--shadow-cta);
+  }
+  .num {
+    font-variant-numeric: tabular-nums;
+    letter-spacing: -0.02em;
+  }
+}
