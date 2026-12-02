@@ -1,0 +1,98 @@
+body{
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 100px;
+}
+
+/* CARD */
+.card{
+    background: white;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,.15);
+    text-align: center;
+    transition: all 0.5s ease;
+}
+
+/* CARD 1 */
+.card:hover{
+    transform: translateY(-15px) rotate(3deg);
+    box-shadow: 0 15px 30px rgba(0,0,0,.25);
+}
+
+/* BOTÃO */
+button{
+    background-color: royalblue;
+    transition: all 0.5s ease;
+    padding: 15px 30px;
+    border-radius: 8px;
+    border: none;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* EFEITO HOVER */
+button:hover{
+    background-color: darkblue;
+    
+    /* aumenta */
+    transform:
+        scale(1.15)
+        /* gira */
+        rotate(8deg)
+        /* desloca */
+        translateY(-8px)
+        translateX(5px);
+
+    box-shadow: 0 10px 20px rgba(0,0,0,.3);
+}
+
+/* CARD 2 */
+.card2:hover{
+    transform: translateX(15px) rotate(-4deg);
+}
+
+.card2 button{
+    background: linear-gradient(45deg,#ff6b6b,#ff9800);
+}
+
+.card2 button:hover{
+    transform:
+        scale(1.2)
+        rotate(-10deg)
+        translateY(10px);
+
+    background: linear-gradient(45deg,#e63946,#e76f51);
+}
+
+
+button{
+    background-color: royalblue;
+    color: white;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    animation: pulso 2s infinite ease-in-out;
+}
+
+@keyframes pulso {
+    0%{
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50%{
+        opacity: 0.7;
+        transform: scale(1.08);
+    }
+
+    100%{
+        opacity: 1;
+        transform: scale(1);
+    }
+}

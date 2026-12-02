@@ -118,7 +118,7 @@
     const { perfil, title, subtitle, tabs, tab, contentHtml, fabHtml } = opts;
     const sessao = getSessao();
     const aside = `<aside class="hidden w-60 shrink-0 flex-col bg-primary p-4 text-primary-foreground lg:flex">
-      <div class="flex items-center gap-2 px-2 py-3 text-xl font-extrabold">${icon("Snowflake", "h-6 w-6")}Caixa de Gelo</div>
+      <div class="flex items-center gap-2 px-2 py-3 text-xl font-extrabold">${icon("Snowflake", "h-6 w-6")}ELDER chato</div>
       <nav class="mt-4 space-y-1">${tabs.map((t) =>
         `<button onclick="App.setTab('${perfil}','${t.id}')" class="flex w-full items-center gap-3 rounded-xl px-3 py-3 text-left font-bold ${t.id === tab ? "bg-accent" : "opacity-75 hover:bg-primary-foreground/10"}">${icon(t.icon, "h-5 w-5")}${t.label}</button>`
       ).join("")}</nav>
@@ -148,7 +148,7 @@
           ${offlineBanner()}
           <header class="bg-sea px-4 pb-5 pt-4 text-primary-foreground lg:px-8">
             <div class="flex items-center justify-between text-xs font-bold opacity-90">
-              <span class="flex items-center gap-1 lg:invisible">${icon("Snowflake", "h-4 w-4")}Caixa de Gelo</span>
+              <span class="flex items-center gap-1 lg:invisible">${icon("Snowflake", "h-4 w-4")}ELDER chato</span>
               ${logout}
             </div>
             <h1 class="mt-3 text-2xl font-extrabold leading-tight lg:text-3xl">${esc(title)}</h1>
@@ -312,7 +312,7 @@
         : `<button aria-label="Tirar ${esc(e.nome)} da lista" onclick="App.excluirEspecie('${e.id}')" class="rounded-full bg-muted p-2.5 text-accent">${icon("Trash2", "h-5 w-5")}</button>`;
       return UI.card(`<img src="${e.foto}" alt="${esc(e.nome)}" loading="lazy" class="h-16 w-16 shrink-0 rounded-xl object-cover" />
         <div class="min-w-0 flex-1"><div class="truncate text-base font-extrabold">${esc(e.nome)}</div>
-          <div class="text-xs text-muted-foreground">${uso ? "em uso na caixa de gelo" : "livre pra entrar no gelo"}${e.por ? " · por " + esc(e.por) : ""}</div></div>${acao}`,
+          <div class="text-xs text-muted-foreground">${uso ? "em uso na ELDER CHATO" : "livre pra entrar no gelo"}${e.por ? " · por " + esc(e.por) : ""}</div></div>${acao}`,
         "flex items-center gap-3 p-3");
     }).join("");
     return `<button onclick="App.openCadPeixe()" class="${UI.btnCls("cta", true, "w-full")}">${icon("Plus", "h-5 w-5")}Cadastrar Peixe</button>${lista}`;
@@ -341,7 +341,7 @@
 
   // ================= PESCADOR =================
   const TABS_PESC = [
-    { id: "gelo", label: "Caixa de Gelo", icon: "Snowflake" },
+    { id: "gelo", label: "ELDER CHATO", icon: "Snowflake" },
     { id: "encomendas", label: "Encomendas", icon: "Ship" },
     { id: "caderninho", label: "Caderninho", icon: "BookOpen" },
     { id: "cadastros", label: "Cadastros", icon: "ClipboardList" },

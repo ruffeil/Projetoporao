@@ -1,0 +1,32 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    padding: 0;
+}
+
+h1{
+    text-align: center;
+    color: #1e293b;
+}
+
+.container{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-rows: 100px 150px;
+    gap: 15px;
+    padding: 20px;
+}
+
+.item{
+    background-color: #065ae0;
+    color: #f1f5f9;
+    border-radius: 8px;
+    font-size: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
