@@ -1,0 +1,105 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+ }
+
+ header{
+    background-color: #0f172a;
+    color: #f1f5f9;
+    padding: 30px;
+ }
+
+ header p{
+    background-color: #0f172a;
+    color: #f1f5f9;
+    padding: 10px;
+    
+}
+
+ .noticias{
+    display: grid;
+    grid-template-columns: 
+    repeat(auto-fit, minmax(220px, 1fr));
+    grid-template-rows: minmax(160px, auto);
+    gap: 15px;
+    padding: 20px;
+    max-width: 1200px;
+    margin: 20px auto;
+ }
+
+ .card{
+    background-color: rgb(224, 221, 216);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0f172a;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transform: transform 0.3s;
+    font-size: 15px;
+ }
+
+ .card:hover{
+    transform: translatey(-20px);
+ }
+
+ .imagem{
+    background: #e2e8f0;
+    font-size: 65px;
+    text-align: center;
+ }
+
+
+ .destaque{
+background-color: rgb(17, 48, 48);
+color: #e6eaf3;
+grid-column: span 2;
+grid-row: span 2;
+ }
+
+ .destaque h2{
+    font-size: 30px;
+    
+ }
+
+ .web{
+    background-color: seagreen;
+    color: #e6eaf3;
+    
+ }
+
+ .seguranca{
+    background-color: #a613d3;
+    color: #e6eaf3;
+    
+ }
+
+.comum{
+    background-color: #10e7dc;
+    color: #02255e;
+    
+ }
+
+.newsletter{
+    background-color: #2052c9;
+    color: #07244b;
+    border-radius: 10px;
+    padding: 30px;
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+ }
+
+ .newsletter:hover{
+    transform: translatey(-10px);
+    background-color: #13d313;
+}
+

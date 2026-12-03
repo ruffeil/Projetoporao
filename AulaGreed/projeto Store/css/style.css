@@ -1,0 +1,88 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f5f9;
+    color: #1e293b;
+}
+
+ header{
+    background-color: #0f172a;
+    color: #f1f5f9;
+    padding: 30px;
+    text-align: center;
+}
+
+header p{
+    margin-top: 10px;
+}
+
+main{
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+}
+
+h2{
+    margin-bottom: 20px;
+}
+
+.produtos{
+    display: grid;
+    grid-template-columns: 
+    repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card{
+    background-color: rgb(224, 221, 216);
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px #0f172a;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transform: transform 0.3s;
+}
+
+.card:hover{
+    transform: translatey(-20px);
+
+}
+
+.imagem{
+    background: #e2e8f0;
+    font-size: 65px;
+    text-align: center;
+    border-radius: 20px;
+}
+
+.card p{
+    color: #64748b;
+}
+
+.card strong{
+    color: #16a34a;
+    font-size: 22px;
+}
+
+button{
+    background-color: #2857c4;
+    color: #f1f5f9;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: auto;
+    transition: background-color 0.3s;
+}
+
+button:hover{
+    background-color: #2e5868;
+}
+
+
